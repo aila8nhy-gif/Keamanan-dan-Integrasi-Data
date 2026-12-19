@@ -1,0 +1,30 @@
+{
+  "kelompok": 4,
+  "anggota": [
+    [
+      "Anindya Saraswati Ayu Dewayani",
+      "25031554020"
+    ],
+    [
+      "Manha Nadia Tara",
+      "25031554243"
+    ],
+    [
+      "Adila Nurhidayati",
+      "25031554249"
+    ]
+  ],
+  "konfig": {
+    "seed": 4042,
+    "n_entri": 5000,
+    "ukuran_batch": 512,
+    "algoritma_ttd": "ed25519",
+    "n_ukur_verifikasi": [
+      1000,
+      10000
+    ],
+    "mode_uji_cepat": false
+  },
+  "konfig_id": "b04a3287",
+  "algoritma_ttd": "ed25519"
+}
